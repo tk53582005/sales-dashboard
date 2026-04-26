@@ -1,5 +1,8 @@
 # Sales Dashboard
 
+## デモ
+https://sales-dashboard-green-rho.vercel.app
+
 ## 概要
 売上・顧客構成・成長率を可視化した営業戦略ダッシュボードです。
 
