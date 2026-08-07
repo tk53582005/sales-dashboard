@@ -1,27 +1,48 @@
+Japanese version: [README_ja.md](README_ja.md)
+
 # Sales Dashboard
 
-## デモ
-https://sales-dashboard-green-rho.vercel.app
+A sales analytics dashboard built around the KPIs a sales manager actually uses to make decisions — not just data visualization for its own sake.
 
-## 概要
-売上・顧客構成・成長率を可視化した営業戦略ダッシュボードです。
+**Live Demo:** https://sales-dashboard-green-rho.vercel.app
+**Repository:** https://github.com/tk53582005/sales-dashboard
 
-## 主な機能
-- 総売上・前月比・受注件数・新規/既存比率のKPI表示
-- 月別売上推移の折れ線グラフ
-- 新規顧客 / 既存顧客の売上比率
-- 顧客TOP5の売上ランキング
-- レスポンシブ対応
+## What This Project Is
 
-## 使用技術
-- React
-- Vite
-- Tailwind CSS
-- Recharts
+A single-page dashboard showing total revenue, month-over-month change, order count, new-vs-existing customer ratio, a revenue trend chart, and a top-5 customer ranking.
 
-## セットアップ
+## Why I Built It
+
+After 15 years in B2B sales, I know which numbers a sales manager actually looks at every week: not just "how much did we sell," but "is it growing," "how many deals," "are we too dependent on existing accounts," and "who are our most important customers right now." Most portfolio dashboards visualize whatever data is easiest to fake. This one is designed around the metrics I've personally used to make decisions, then implemented as a real, working data visualization app.
+
+## Key Features
+
+- KPI display: total revenue, month-over-month change, order count, new-vs-existing customer ratio
+- Monthly revenue trend line chart
+- New vs. existing customer revenue split
+- Top-5 customer ranking by revenue
+- Responsive layout
+
+## Tech Stack
+
+- **Framework:** React (Vite)
+- **Styling:** Tailwind CSS
+- **Charts:** Recharts
+
+## Architecture
+
+- Client-side single-page app (Vite + React), no backend — data is loaded and transformed in the browser, then passed to Recharts components
+- KPI cards and charts are built as reusable components driven by a shared dataset, so the same underlying data powers every visualization on the page
+
+## How to Run
 
 ```bash
 npm install
 npm run dev
 ```
+
+## Future Improvements
+
+- Date-range filtering instead of a fixed period
+- CSV/Excel import so the dashboard can run on a client's actual sales data
+- Export to PDF/image for sharing in reports
